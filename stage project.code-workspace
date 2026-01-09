@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../stage project"
+		},
+		{
+			"path": "../images of"
+		},
+		{
+			"path": "../../Documents/p1"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../python"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "projetstage"
+	}
+}
